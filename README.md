@@ -1,33 +1,30 @@
-# Chetanya Malhotra (`chetanyamalhotra-jpg`)
+# Chetanya Malhotra
 
-MBBS graduate working in healthcare AI, focused on **measurement and evaluation tooling for medical AI**.
-
-## Featured work
-
-### [medeval-lab](https://github.com/chetanyamalhotra-jpg/medeval-lab) ([v0.6.0](https://github.com/chetanyamalhotra-jpg/medeval-lab/releases/tag/v0.6.0))
-An independent, local-first **Medical AI Papers & Models Evaluation Harness** for auditing medical benchmark items, running structured multi-model / multi-judge evaluations, and reporting reliability statistics honestly.
-
-- **Paper Packs & Presets:** Versioned `paper.yaml` protocol schema with 3 synthetic starter templates and 5 built-in presets (`healthbench-rubric`, `medcalc-bench`, `medhallu-detect`, `medxpertqa-text`, `medsafety-bench`) — no upstream datasets redistributed.
-- **Matrix Runner & Offline Re-Grade:** Evaluates `1 Paper Pack × N target models × M graders/judges` with separate target/evaluator roles, content-addressed caching, stop/resume, hard spend/call caps, and zero-target-call offline re-grading.
-- **Reliability & Paper-Grade Statistics:** Seeded bootstrap CIs, exact/chi-square McNemar tests, paired bootstrap differences, Cohen's/Fleiss' kappa, Krippendorff's alpha, Gwet's AC1, and cross-family judge error correlation (φ).
-- **Reproducible Exports & Local BYOK UI:** Deterministic `bundle.zip`, `report.md`, `results_table.tex`, and `citations.bib` exports, plus a loopback-only local UI with strict token/origin/CSP checks and in-memory key handling.
-
-> *Research tool, not a medical device. `medeval-lab` has no clinical validation; automated tests and Ubuntu/Windows CI run offline on mock transports and synthetic data.*
-
-## Other public projects
-
-- **[health-cli-projects](https://github.com/chetanyamalhotra-jpg/health-cli-projects)** — small educational Python CLIs: a bounded drug-dose calculator, a local SQLite patient-record manager, and a BMI calculator. Input validation, `pytest`, `ruff`, and GitHub Actions CI. Explicitly not clinically validated and not for real patient data.
-
-## How I work
-
-- Automated tests, browser checks, lint, secret scans, and OSS audits run in CI on Ubuntu and Windows; Dependabot keeps dependencies current.
-- Documentation leads with limitations and what is *not* verified, not just features.
-- Small, reviewable changes with commit messages that explain why.
-
-## Stack
-
-Python · FastAPI · pytest · Playwright · ruff · SQLite · GitHub Actions · lm-evaluation-harness · statistical agreement & reliability methods
+**Bachelor of Medicine (MBBS)** · Clinical AI Evaluation · Medical Benchmark Integrity · Open-Source Evaluation Infrastructure
 
 ---
 
-*Open to review or collaboration — open an issue on any repository.*
+## Shipped Systems
+
+| System | Focus | Links |
+| --- | --- | --- |
+| **MedBench Audit** | Strictly verified observatory auditing 17 clinical AI benchmarks across 6 methodological axes, veto caps, and Clinical True Index v1 | [medbenchaudit.org](https://medbenchaudit.org) · [`MedBenchAudit/medbench-audit`](https://github.com/MedBenchAudit/medbench-audit) |
+| **medeval-lab** | Local-first medical AI evaluation harness for declarative Paper Packs, multi-judge matrices, and paper-grade reliability statistics | [`chetanyamalhotra-jpg/medeval-lab`](https://github.com/chetanyamalhotra-jpg/medeval-lab) |
+| **MedJudge-S1** | Calibrated CPU-runnable INT8 ONNX clinical grounding classifier paired with deterministic Tier 0 verifiers and BYOK Tier 2 judge escalation | [`chetanyamalhotra-jpg/medjudge-s1`](https://github.com/chetanyamalhotra-jpg/medjudge-s1) |
+| **Evaluation Studio** | Local-first BYOK/BYOT/BYOP evaluation harness emitting cryptographically hashed Portable Eval Receipts | [`chetanyamalhotra-jpg/evaluation-studio`](https://github.com/chetanyamalhotra-jpg/evaluation-studio) |
+
+---
+
+## Core Focus
+
+- Auditing clinical AI benchmark contamination, verbosity bias, and cross-harness variance.
+- Building deterministic, CI-enforced evaluation harnesses for medical papers and frontier models.
+- Training and evaluating lightweight local clinical grading classifiers.
+
+---
+
+## Open Science & Profiles
+
+- **Live Observatory:** [medbenchaudit.org](https://medbenchaudit.org)
+- **Open Science Framework (OSF) Registration:** [doi.org/10.17605/OSF.IO/JZDVN](https://doi.org/10.17605/OSF.IO/JZDVN)
+- **Organization:** [github.com/MedBenchAudit](https://github.com/MedBenchAudit)
